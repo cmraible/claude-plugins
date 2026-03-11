@@ -1,0 +1,8 @@
+{
+  "name": "quality-review-plugin",
+  "description": "Adds a /quality-review skill for concise code review passes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Chris Raible"
+  }
+}

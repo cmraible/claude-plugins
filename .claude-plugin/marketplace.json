@@ -1,0 +1,28 @@
+{
+  "name": "cmraible-plugins",
+  "owner": {
+    "name": "Chris Raible"
+  },
+  "metadata": {
+    "description": "A GitHub-hosted Claude plugin marketplace for reusable team plugins.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "quality-review-plugin",
+      "source": "./plugins/quality-review-plugin",
+      "description": "Adds a /quality-review skill for concise code review passes.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Chris Raible"
+      },
+      "category": "code-quality",
+      "tags": [
+        "review",
+        "quality",
+        "security",
+        "performance"
+      ]
+    }
+  ]
+}
